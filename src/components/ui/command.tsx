@@ -4,10 +4,7 @@ import { Command as CommandPrimitive } from "cmdk";
 import { Search } from "lucide-react";
 
 import { cn } from "@/lib/utils";
-// The dialog component file is named `dailog.tsx` (typo) in the codebase —
-// import from that path to avoid module resolution errors. Consider renaming
-// the file to `dialog.tsx` for clarity and updating imports project-wide.
-import { Dialog, DialogContent } from "@/components/ui/dailog";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
 
 const Command = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive>,
